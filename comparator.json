@@ -1,0 +1,19 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "definition_names": [
+    "SpiralWave.cgl_K",
+    "SpiralWave.cgl_U"
+  ],
+  "theorem_names": [
+    "SpiralWave.relative_equilibrium_uniformly_stable",
+    "SpiralWave.cgl_wavenumber_continuation",
+    "SpiralWave.cgl_spiral_continuation",
+    "SpiralWave.cgl_spiral_satisfies_hypotheses"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
