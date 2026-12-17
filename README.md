@@ -16,15 +16,15 @@ The theorem statements (without proof) are fully contained in
 
 The definitions of the CGL spiral profile (`cgl_U`) and wavenumber (`cgl_K`) are left
 as `sorry` and are to be constructed as part of the proof. The theorems
-`cgl_wavenumber_continuation` and `cgl_spiral_continuation` identify the profile
+`cgl_spiral_continuation` and `cgl_wavenumber_continuation` identify the profile
 and wavenumber as a continuation from the degree-one vortex.
 
 Proofs of the statements above (including construction of `cgl_U` and `cgl_K`) are
-contained in [Solution.lean](Solution.lean).
+contained in [Solution.lean](Solution.lean) and its imports.
 
 ## Verification
 
-To audit the theorem statements, examine `Challenge.lean` (which imports only Mathlib).
+To audit the theorem statements, examine [`Challenge.lean`](Challenge.lean) (which imports only Mathlib).
 
 To verify the proof, first run `lake exe cache get` (optional, to fetch the Mathlib cache) and then
 ```
