@@ -40,8 +40,16 @@ and that they use only the permitted axioms.
 
 The project is pinned to Lean and Mathlib version `4.37.0`.
 
-This work was supported in part by a grant of access to OpenAI models through the
-ChatGPT for Academic Researchers program.
+## AI usage
+
+The theorem statements in `Challenge.lean` were written mostly by hand. Proofs were 
+autonomously developed and formalized by GPT-6 Astra using Codex in VSCode.
+
+## Funding
+
+This work was supported by:
+- The NWO VICI subsidy VI.C.242.087.
+- A grant of access to OpenAI models through the ChatGPT for Academic Researchers program.
 
 ## License
 
