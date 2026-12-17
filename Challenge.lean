@@ -6,7 +6,12 @@ public import Mathlib
 # Nonlinear stability for reaction-diffusion relative equilibria
 
 Reference solution: `U(R_{-ω₀ t} x)`.
-Zero rotation, zero winding, and constant far fields are allowed.
+Zero rotation, zero or multiple winding, and constant far fields are allowed.
+The notation and setup mostly follow the conventions from [1].
+
+* [1] B. Sandstede and A. Scheel, "Spiral waves: linear and nonlinear theory",
+  Memoirs of the American Mathematical Society 285 (2023), doi:10.1090/memo/1413.
+
 -/
 
 @[expose] public noncomputable section
