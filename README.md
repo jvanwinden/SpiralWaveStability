@@ -15,7 +15,7 @@ The theorem statements (without proof) are fully contained in
 - Spectral stability of the CGL spiral (`cgl_spiral_satisfies_hypotheses`).
 
 The definitions of the CGL spiral profile (`cgl_U`) and wavenumber (`cgl_K`) are left
-as `sorry` and are to be constructed as part of the proof. The theorems
+as `sorry` and are constructed as part of the proof. The theorems
 `cgl_spiral_continuation` and `cgl_wavenumber_continuation` identify the profile
 and wavenumber as a continuation from the degree-one vortex.
 
