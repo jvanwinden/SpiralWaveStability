@@ -24,7 +24,7 @@ contained in [Solution.lean](Solution.lean) and its imports.
 
 ## Verification
 
-To audit the theorem statements, examine [`Challenge.lean`](Challenge.lean) (which imports only Mathlib).
+To audit the theorem statements, examine [Challenge.lean](Challenge.lean) (which imports only Mathlib).
 
 To verify the proof, first run `lake exe cache get` (optional, to fetch the Mathlib cache) and then
 ```
